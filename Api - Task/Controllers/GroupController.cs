@@ -1,6 +1,7 @@
 ﻿using Api___Task.Data;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using Api___Task.Models;
 
 namespace Api___Task.Controllers
 {
