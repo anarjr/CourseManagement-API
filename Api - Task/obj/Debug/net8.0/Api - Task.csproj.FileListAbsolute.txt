@@ -296,7 +296,6 @@ C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\obj\Debug\net8.0\staticwebassets
 C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\obj\Debug\net8.0\staticwebassets.build.endpoints.json
 C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\obj\Debug\net8.0\swae.build.ex.cache
-C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\obj\Debug\net8.0\Api - Task.csproj.Up2Date
 C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\obj\Debug\net8.0\Api - Task.dll
 C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\obj\Debug\net8.0\refint\Api - Task.dll
@@ -306,3 +305,4 @@ C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\obj\Debug\net8.0\ref\Api - Task.
 C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\bin\Debug\net8.0\AutoMapper.dll
 C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
 C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
