@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Api - Task")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8820fbd97abdc0331e8ca0cb51922ef76eea1498")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d6df40efbdeefb8af638eead0ffdf31ff359b018")]
 [assembly: System.Reflection.AssemblyProductAttribute("Api - Task")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Api - Task")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

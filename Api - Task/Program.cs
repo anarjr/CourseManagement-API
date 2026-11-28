@@ -1,3 +1,5 @@
+using Api___Task.Interfaces;
+using Api___Task.Services;
 using Microsoft.EntityFrameworkCore;
 using Api___Task.Data;
 using Api___Task.Mappings;
@@ -15,6 +17,14 @@ builder.Services.AddDbContext<AppDbContext>(options =>
         builder.Configuration.GetConnectionString("DefaultConnection")));
 
 builder.Services.AddAutoMapper(cfg => { }, typeof(MappingProfile));
+
+
+builder.Services.AddScoped<IStudentService, StudentService>();
+builder.Services.AddScoped<IGroupService, GroupService>();
+builder.Services.AddScoped<ICourseService, CourseService>();
+builder.Services.AddScoped<ITeacherService, TeacherService>();
+
+
 
 var app = builder.Build();
 
