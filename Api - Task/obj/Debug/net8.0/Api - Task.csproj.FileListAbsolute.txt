@@ -303,3 +303,6 @@ C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\obj\Debug\net8.0\refint\Api - Ta
 C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\obj\Debug\net8.0\Api - Task.pdb
 C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\obj\Debug\net8.0\Api - Task.genruntimeconfig.cache
 C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\obj\Debug\net8.0\ref\Api - Task.dll
+C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\bin\Debug\net8.0\AutoMapper.dll
+C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\anarjr\Desktop\Api\API-Task\Api - Task\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
