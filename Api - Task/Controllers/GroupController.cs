@@ -1,7 +1,6 @@
-﻿using Api___Task.Data;
-using Microsoft.AspNetCore.Http;
+﻿using Api___Task.DTOs;
+using Api___Task.Interfaces;
 using Microsoft.AspNetCore.Mvc;
-using Api___Task.Models;
 
 namespace Api___Task.Controllers
 {
@@ -9,21 +8,17 @@ namespace Api___Task.Controllers
     [ApiController]
     public class GroupController : ControllerBase
     {
-        private readonly AppDbContext _context;
+        private readonly IGroupService _service;
 
-        public GroupController(AppDbContext context)
-        {
-            _context = context;
-        }
+        public GroupController(IGroupService service) => _service = service;
 
         [HttpPost]
-        public IActionResult Create(Group group)
+        public async Task<IActionResult> Create(GroupCreateDto dto)
         {
-            _context.Groups.Add(group);
-            _context.SaveChanges();
+            var result = await _service.CreateAsync(dto);
+            if (result == null) return BadRequest("Belə bir kurs yoxdur.");
 
-            return Ok(group);
+            return Ok(result);
         }
     }
 }
-

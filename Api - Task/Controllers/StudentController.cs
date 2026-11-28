@@ -1,6 +1,5 @@
-﻿using Api___Task.Data;
-using Api___Task.Models;
-using Microsoft.AspNetCore.Http;
+﻿using Api___Task.DTOs;
+using Api___Task.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 
 namespace Api___Task.Controllers
@@ -9,21 +8,17 @@ namespace Api___Task.Controllers
     [ApiController]
     public class StudentController : ControllerBase
     {
-        private readonly AppDbContext _context;
+        private readonly IStudentService _service;
 
-        public StudentController(AppDbContext context)
-        {
-            _context = context;
-        }
+        public StudentController(IStudentService service) => _service = service;
 
         [HttpPost]
-        public IActionResult Create(Student student)
+        public async Task<IActionResult> Create(StudentCreateDto dto)
         {
-            _context.Students.Add(student);
-            _context.SaveChanges();
+            var result = await _service.CreateAsync(dto);
+            if (result == null) return BadRequest("Belə bir qrup yoxdur.");
 
-            return Ok(student);
+            return Ok(result);
         }
     }
 }
-
